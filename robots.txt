@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+# بعد تحديد الدومين أضف: Sitemap: https://YOUR-DOMAIN/sitemap.xml
